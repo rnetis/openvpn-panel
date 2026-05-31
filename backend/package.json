@@ -1,0 +1,14 @@
+{
+  "name": "openvpn-panel-backend",
+  "version": "1.0.0",
+  "description": "Lightweight web panel for managing OpenVPN users — wraps the angristan install script in a nice UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
